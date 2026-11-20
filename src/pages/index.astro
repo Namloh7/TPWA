@@ -1,0 +1,86 @@
+---
+import "../styles/style.css"
+
+ import BaseLayout from "../layouts/BaseLayout.astro"
+ import Card from "../components/Card.astro"
+ import cernadira from "../assets/cernaDira.svg"
+ import velkytresk from "../assets/velkyTresk.svg"
+ import exoplaneta from "../assets/exoPlaneta.svg"
+ import temnahmota from "../assets/temnaHmota.svg"
+ import kosmickemise from "../assets/kosmickeMise.svg"
+ import mimozemstan from "../assets/mimozemstan.svg"
+ import Hero from "../components/Hero.astro"
+
+// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
+// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+---
+
+<BaseLayout>
+    <Hero 
+    type = "overlay"
+    image = {cernadira.src}
+    alt = "Velký třesk"
+    />
+
+
+    <section class = "cards container" >     
+        <Card
+            title = "Černé díry: Největší záhada vesmíru",
+            description = "Objev objekty s tak silnou gravitací, že jim neunikne ani světlo.",
+            imgSource = {cernadira.src}
+            href= /cernadira
+            theme = "#C3B6E8"
+            type = "Černé díry"
+        />
+        
+        
+        <Card
+        title = "Velký třesk: Jak vznikl vesmír?",
+        description = "Jak vznikly hvězdy, galaxie i naše planeta? Odpověď začíná před 13,8 miliardy let.",
+        imgSource = {velkytresk.src}
+        href= /velkytresk
+        theme = "#DCE797"
+        type = "DOPLNIT";
+        />
+    
+
+        <Card
+        title = "Exoplanety: Cizí světy za hranicemi Sluneční soustavy",
+        description = "Tisíce objevených planet obíhají vzdálené hvězdy. Mohla by některá z nich hostit život?",
+        imgSource = {exoplaneta.src}
+        href= /exoplaneta
+        theme = "#F9D5A7"
+        type = "DOPLNIT"
+        />
+
+
+        <Card
+        title = "Temná hmota: Neviditelná část vesmíru",
+        description = "Tvoří většinu hmoty ve vesmíru, přesto ji nikdo nikdy přímo neviděl.",
+        imgSource = {temnahmota.src},
+        href = /temnahmota
+        theme = "#A7D9F9"
+        type = "DOPLNIT"
+        />
+
+
+        <Card
+        title = "Kosmické mise: Cesty, které změnily naše poznání vesmíru",
+        description = "Od prvního člověka ve vesmíru až po Webbův teleskop. Poznej mise, které změnily historii lidstva.",
+        imgSource = {kosmickemise.src},
+        href = /kosmickemise
+        theme = "#F9A7A7"
+        type = "DOPLNIT"
+        />
+
+        <Card
+        title = "Hledání mimozemského života",
+        description = "Jsme ve vesmíru sami? Vědci pátrají po stopách života na vzdálených planetách i v naší Sluneční soustavě.",
+        imgSource = {mimozemstan.src}
+        href = /mimozemstan
+        theme = "#D6D1C6"
+        type = "DOPLNIT"
+        />
+    </section>
+	
+</BaseLayout>

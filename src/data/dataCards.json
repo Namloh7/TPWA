@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Černé díry: Největší záhada vesmíru",
+    "description": "Objev objekty s tak silnou gravitací, že jim neunikne ani světlo.",
+    "imgSource": { "src": "cernadira.src" },
+    "href": "/cernadira",
+    "theme": "#C3B6E8",
+    "type": "DOPLNIT"
+  },
+  {
+    "title": "Exoplanety: Hledání nových světů",
+    "description": "Objev planety mimo naši sluneční soustavu a zjisti, zda jsou obyvatelné.",
+    "imgSource": { "src": "exoplanety.src" },
+    "href": "/exoplanety",
+    "theme": "#A8D5BA",
+    "type": "DOPLNIT"
+  },
+  {
+    "title": "Temná hmota: Neviditelná síla vesmíru",
+    "description": "Zjisti, jak temná hmota ovlivňuje pohyb galaxií a strukturu vesmíru.",
+    "imgSource": { "src": "temnahmota.src" },
+    "href": "/temnahmota",
+    "theme": "#F5CBA7",
+    "type": "DOPLNIT"
+  },
+  {
+    "title": "Gravitace: Síla, která drží vesmír pohromadě",
+    "description": "Prozkoumej, jak gravitace ovlivňuje pohyb planet, hvězd a galaxií.",
+    "imgSource": { "src": "gravitace.src" },
+    "href": "/gravitace",
+    "theme": "#FAD7A0",
+    "type": "DOPLNIT"
+  },
+  {
+    "title": "Časoprostor: Zakřivení reality",
+    "description": "Zjisti, jak hmota a energie ovlivňují zakřivení časoprostoru.",
+    "imgSource": { "src": "casoprostor.src" },
+    "href": "/casoprostor",
+    "theme": "#D6EAF8",
+    "type": "DOPLNIT"
+  },
+  {
+    "title": "Hledání mimozemského života",
+    "description": "Jsme ve vesmíru sami? Vědci pátrají po stopách života na vzdálených planetách i v naší Sluneční soustavě.",
+    "imgSource": { "src": "mimozemstan.src" },
+    "href": "/mimozemstan",
+    "theme": "#D6D1C6",
+    "type": "DOPLNIT"
+  }
+]

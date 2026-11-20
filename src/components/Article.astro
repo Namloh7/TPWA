@@ -1,0 +1,10 @@
+---
+ const {title, image, alt,href  } = Astro.props
+---
+
+    <section class = "article">
+    <h1 class = "article__title">{title}</h1>
+    <img src={image} alt={alt} class = "article__image">
+
+    <slot/>
+</section>

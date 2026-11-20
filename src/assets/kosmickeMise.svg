@@ -1,0 +1,130 @@
+<svg width="600" height="340" viewBox="0 0 600 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Flight trajectory -->
+  <path
+    d="M110 250C170 220 220 150 300 120C380 90 450 120 510 80"
+    stroke="#292A28"
+    stroke-width="2"
+    stroke-dasharray="8 8"
+  />
+
+  <!-- Planet -->
+  <circle
+    cx="120"
+    cy="250"
+    r="45"
+    stroke="#292A28"
+    stroke-width="2"
+  />
+
+  <!-- Orbit around planet -->
+  <ellipse
+    cx="120"
+    cy="250"
+    rx="75"
+    ry="28"
+    stroke="#292A28"
+    stroke-width="2"
+  />
+
+  <!-- Rocket -->
+  <path
+    d="M275 110
+       C295 85 325 85 345 110
+       L330 150
+       L290 150
+       Z"
+    stroke="#292A28"
+    stroke-width="2"
+    fill="none"
+  />
+
+  <!-- Rocket window -->
+  <circle
+    cx="310"
+    cy="115"
+    r="8"
+    stroke="#292A28"
+    stroke-width="2"
+  />
+
+  <!-- Rocket fins -->
+  <path
+    d="M290 150L275 170L295 160"
+    stroke="#292A28"
+    stroke-width="2"
+  />
+
+  <path
+    d="M330 150L345 170L325 160"
+    stroke="#292A28"
+    stroke-width="2"
+  />
+
+  <!-- Exhaust -->
+  <path
+    d="M300 150L305 190L310 150L315 190L320 150"
+    stroke="#292A28"
+    stroke-width="2"
+  />
+
+  <!-- Satellite -->
+  <rect
+    x="445"
+    y="105"
+    width="30"
+    height="20"
+    stroke="#292A28"
+    stroke-width="2"
+  />
+
+  <line
+    x1="425"
+    y1="115"
+    x2="445"
+    y2="115"
+    stroke="#292A28"
+    stroke-width="2"
+  />
+
+  <line
+    x1="475"
+    y1="115"
+    x2="495"
+    y2="115"
+    stroke="#292A28"
+    stroke-width="2"
+  />
+
+  <rect
+    x="405"
+    y="95"
+    width="20"
+    height="40"
+    stroke="#292A28"
+    stroke-width="2"
+  />
+
+  <rect
+    x="495"
+    y="95"
+    width="20"
+    height="40"
+    stroke="#292A28"
+    stroke-width="2"
+  />
+
+  <!-- Signal waves -->
+  <path
+    d="M520 100C540 110 540 120 520 130"
+    stroke="#292A28"
+    stroke-width="2"
+  />
+
+  <path
+    d="M535 90C565 105 565 125 535 140"
+    stroke="#292A28"
+    stroke-width="2"
+  />
+
+</svg>

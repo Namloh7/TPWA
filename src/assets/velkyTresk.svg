@@ -1,0 +1,31 @@
+<svg width="600" height="340" viewBox="0 0 600 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Expanding waves -->
+  <circle cx="300" cy="170" r="35" stroke="#292A28" stroke-width="2"/>
+  <circle cx="300" cy="170" r="65" stroke="#292A28" stroke-width="2"/>
+  <circle cx="300" cy="170" r="95" stroke="#292A28" stroke-width="2"/>
+  <circle cx="300" cy="170" r="125" stroke="#292A28" stroke-width="2"/>
+
+  <!-- Explosion rays -->
+  <line x1="300" y1="30" x2="300" y2="80" stroke="#292A28" stroke-width="2"/>
+  <line x1="300" y1="260" x2="300" y2="310" stroke="#292A28" stroke-width="2"/>
+
+  <line x1="160" y1="170" x2="210" y2="170" stroke="#292A28" stroke-width="2"/>
+  <line x1="390" y1="170" x2="440" y2="170" stroke="#292A28" stroke-width="2"/>
+
+  <line x1="200" y1="70" x2="235" y2="105" stroke="#292A28" stroke-width="2"/>
+  <line x1="365" y1="235" x2="400" y2="270" stroke="#292A28" stroke-width="2"/>
+
+  <line x1="200" y1="270" x2="235" y2="235" stroke="#292A28" stroke-width="2"/>
+  <line x1="365" y1="105" x2="400" y2="70" stroke="#292A28" stroke-width="2"/>
+
+  <!-- Central singularity -->
+  <circle cx="300" cy="170" r="18" fill="#292A28"/>
+
+  <!-- Matter particles -->
+  <circle cx="180" cy="120" r="4" fill="#292A28"/>
+  <circle cx="230" cy="250" r="4" fill="#292A28"/>
+  <circle cx="390" cy="105" r="4" fill="#292A28"/>
+  <circle cx="430" cy="220" r="4" fill="#292A28"/>
+
+</svg>

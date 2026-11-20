@@ -1,0 +1,32 @@
+<svg width="600" height="340" viewBox="0 0 600 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Host star -->
+  <circle cx="300" cy="170" r="28" fill="#292A28"/>
+
+  <!-- Habitable zone -->
+  <circle cx="300" cy="170" r="65" stroke="#292A28" stroke-width="2"/>
+  <circle cx="300" cy="170" r="110" stroke="#292A28" stroke-width="2"/>
+
+  <!-- Exoplanet systems -->
+  <ellipse cx="300" cy="170" rx="150" ry="70" stroke="#292A28" stroke-width="2"/>
+  <ellipse cx="300" cy="170" rx="190" ry="95" stroke="#292A28" stroke-width="2"/>
+  <ellipse cx="300" cy="170" rx="230" ry="120" stroke="#292A28" stroke-width="2"/>
+
+  <!-- Exoplanets -->
+  <circle cx="450" cy="170" r="10" fill="#292A28"/>
+  <circle cx="130" cy="170" r="7" fill="#292A28"/>
+  <circle cx="395" cy="85" r="6" fill="#292A28"/>
+  <circle cx="210" cy="255" r="8" fill="#292A28"/>
+  <circle cx="500" cy="125" r="5" fill="#292A28"/>
+
+  <!-- Distant star -->
+  <circle cx="95" cy="80" r="4" fill="#292A28"/>
+  <circle cx="520" cy="265" r="4" fill="#292A28"/>
+
+  <!-- Discovery marker -->
+  <path
+    d="M500 55L503 66L514 69L503 72L500 83L497 72L486 69L497 66L500 55Z"
+    fill="#292A28"
+  />
+
+</svg>

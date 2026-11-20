@@ -1,0 +1,172 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-decoration: none;
+}
+:root {
+  --base-color: rgb(250, 246, 238);
+  --primary-color: #212322;
+
+  --secondary-color: rgb(18, 26, 34);
+}
+
+nav {
+  color: var(--base-color);
+}
+body {
+  background-color: var(--base-color);
+  color: var(--primary-color);
+  display: grid;
+}
+.card__wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 600px;
+  background-color: var(--base-color);
+  gap: 10px;
+  padding-top: 25px;
+  border-bottom: 1px solid #292a28;
+}
+.card__img__container {
+  width: 100%;
+  height: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.card__content {
+  padding: 10px;
+  color: var(--primary-color);
+}
+.card__title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  font-family: "IBM Plex Mono", monospace;
+}
+.card__description {
+  font-size: 1rem;
+  font-family: "Inter", sans-serif;
+  color: rgb(112, 111, 111);
+}
+
+.card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  padding: 25px 0;
+}
+
+.article__title {
+  font-size: 3rem;
+}
+.article__heading {
+  font-family: "IBM Plex Sans", Arial, Sans-Serif;
+  font-size: 1.8em;
+}
+.article__text {
+  font-family: "IBM Plex Sans", Arial, Sans-Serif;
+  font-size: 1em;
+  padding-left: 1rem;
+  line-height: 1.6;
+}
+.article__image {
+  width: 100%;
+}
+.article {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  padding: 10px 100px;
+}
+
+.container {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 1750px;
+}
+.header__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 10px;
+  height: 60px;
+  border-bottom: 1px solid #292a28;
+}
+.header__link {
+  text-decoration: none;
+  font-family: "IBM Plex Mono", monospace;
+  color: black;
+}
+.header__small,
+.footer__small {
+  font-family: "IBM Plex Mono", monospace;
+  color: rgb(112, 111, 111);
+}
+.header__nav {
+  display: flex;
+  gap: 2rem;
+}
+.header__title,
+.footer__title {
+  height: 40px;
+  font-family: "IBM Plex Mono", monospace;
+  color: var(--primary-color);
+}
+.logo__container {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.icon {
+  height: 20px;
+}
+
+.header__small,
+.logo__container {
+  font-family: "IBM Plex Mono", monospace;
+  color: rgb(112, 111, 111);
+}
+
+.header__title {
+  color: var(--primary-color);
+}
+.footer__title {
+  color: var(--base-color);
+}
+.logo__container {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.icon {
+  height: 30px;
+}
+.logo {
+  height: 40px;
+}
+.hero__container {
+  display: flex;
+  align-items: center;
+  gap: 30vh;
+  height: 365px;
+  border-bottom: 1px solid #292a28;
+}
+.hero__title {
+  font-family: "IBM Plex Mono", monospace;
+  color: var(--primary-color);
+  font-size: 4rem;
+}
+.hero__subtitle {
+  font-family: "Inter", sans-serif;
+  color: rgb(112, 111, 111);
+  font-size: 1.25rem;
+}

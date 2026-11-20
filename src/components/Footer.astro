@@ -1,0 +1,35 @@
+---
+import "../styles/style.css"
+---
+<footer class = "footer__container">
+    <aside class = "footer__logo">
+        <h1 class = "footer__title">nebulon</h1>
+        <small class = "footer__small">Vesmírné dobrodružství</small>
+    </aside>
+    
+    <aside class = "footer__contacts">
+        <p class = "footer__text">hello@nebulon.cz</p>
+        <p class = "footer__text">+420 777 123 456</p>
+        <p class = "footer__text">Praha, Česká republika</p>
+    </aside>
+        
+</footer>
+
+<style>
+   .footer__container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+    background-color: var(--primary-color);
+    color: var(--base-color);
+    width: 100%;
+    height:200px;
+    padding: 2rem 4rem; 
+   }
+   
+   .footer__contacts {
+    display: flex;
+    gap: 1rem;
+    }
+</style>
