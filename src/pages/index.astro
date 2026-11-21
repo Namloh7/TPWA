@@ -3,28 +3,86 @@ import "../styles/style.css"
 
  import BaseLayout from "../layouts/BaseLayout.astro"
  import Card from "../components/Card.astro"
- import cernadira from "../assets/cernaDira.svg"
- import velkytresk from "../assets/velkyTresk.svg"
- import exoplaneta from "../assets/exoPlaneta.svg"
- import temnahmota from "../assets/temnaHmota.svg"
- import kosmickemise from "../assets/kosmickeMise.svg"
- import mimozemstan from "../assets/mimozemstan.svg"
  import Hero from "../components/Hero.astro"
+
+ const cards = [
+  {
+    "title": "Černé díry: Největší záhada vesmíru",
+    "description": "Objev objekty s tak silnou gravitací, že jim neunikne ani světlo.",
+    "imgSource": "/images/cernaDira.svg",
+    "href": "/cernadira",
+    "theme": "#C3B6E8",
+    "type": "DOPLNIT"
+  },
+  {
+    "title": "Exoplanety: Hledání nových světů",
+    "description": "Objev planety mimo naši sluneční soustavu a zjisti, zda jsou obyvatelné.",
+    "imgSource": "/images/exoPlaneta.svg",
+    "href": "/exoplanety",
+    "theme": "#A8D5BA",
+    "type": "DOPLNIT"
+  },
+  {
+    "title": "Temná hmota: Neviditelná síla vesmíru",
+    "description": "Zjisti, jak temná hmota ovlivňuje pohyb galaxií a strukturu vesmíru.",
+    "imgSource": "/images/temnaHmota.svg",
+    "href": "/temnahmota",
+    "theme": "#F5CBA7",
+    "type": "DOPLNIT"
+  },
+  {
+    "title": "Gravitace: Síla, která drží vesmír pohromadě",
+    "description": "Prozkoumej, jak gravitace ovlivňuje pohyb planet, hvězd a galaxií.",
+    "imgSource": "/images/velkyTresk.svg",
+    "href": "/gravitace",
+    "theme": "#FAD7A0",
+    "type": "DOPLNIT"
+  },
+  {
+    "title": "Časoprostor: Zakřivení reality",
+    "description": "Zjisti, jak hmota a energie ovlivňují zakřivení časoprostoru.",
+    "imgSource": "/images/kosmickeMise.svg",
+    "href": "/casoprostor",
+    "theme": "#D6EAF8",
+    "type": "DOPLNIT"
+  },
+  {
+    "title": "Hledání mimozemského života",
+    "description": "Jsme ve vesmíru sami? Vědci pátrají po stopách života na vzdálených planetách i v naší Sluneční soustavě.",
+    "imgSource": "/images/mimozemstan.svg",
+    "href": "/mimozemstan",
+    "theme": "#D6D1C6",
+    "type": "DOPLNIT"
+  }
+]
+
+
 
 // Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
 // Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
 
 <BaseLayout>
-    <Hero 
-    type = "overlay"
-    image = {cernadira.src}
-    alt = "Velký třesk"
-    />
+    <Hero />
 
 
     <section class = "cards container" >     
+      {cards.map((card) => (
         <Card
+          title={card.title}
+          description={card.description}
+          imgSource={card.imgSource}
+          href={card.href}
+          theme={card.theme}
+          type={card.type}
+        />
+      ))}
+       
+    </section>
+	
+</BaseLayout>
+
+<!--  <Card
             title = "Černé díry: Největší záhada vesmíru",
             description = "Objev objekty s tak silnou gravitací, že jim neunikne ani světlo.",
             imgSource = {cernadira.src}
@@ -80,7 +138,4 @@ import "../styles/style.css"
         href = /mimozemstan
         theme = "#D6D1C6"
         type = "DOPLNIT"
-        />
-    </section>
-	
-</BaseLayout>
+        /> -->

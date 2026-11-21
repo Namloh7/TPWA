@@ -1,0 +1,26 @@
+---
+import "../styles/style.css";
+const {text} = Astro.props;
+--- 
+<button class="btn--featured">{text}</button>
+
+<style>
+    .btn{
+        height: 40px;
+        background-color: var(--base-color);
+        color: #656861;
+        border:none;
+        font-family: "Inter", sans-serif;
+        padding: 0.75rem 1.5rem;
+    }
+    .btn--featured{
+        height: 40px;
+        background-color: var(--primary-color);
+        color: var(--base-color);
+        border:none;
+        font-family: "Inter", sans-serif;
+        border-radius: 24px;
+        padding: 0.75rem 1.5rem;
+    }
+</style>   
+        
