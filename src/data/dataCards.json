@@ -1,50 +1,370 @@
 [
   {
-    "title": "Černé díry: Největší záhada vesmíru",
-    "description": "Objev objekty s tak silnou gravitací, že jim neunikne ani světlo.",
-    "imgSource": "../assets/cernadira.svg",
-    "href": "/cernadira",
-    "theme": "#C3B6E8",
-    "type": "DOPLNIT"
+    "title": "Černé díry",
+    "description": "Prozkoumej nejzáhadnější objekty ve vesmíru a zjisti, proč ani světlo nedokáže uniknout jejich gravitační síle.",
+    "imgSource": "../assets/blackHole.svg",
+    "href": "/cerne-diry",
+    "theme": "DOPLNIT",
+    "type": "DOPLNIT",
+
+    "mainHeading": "Co je černá díra?",
+    "mainText": "Černá díra je oblast vesmíru s tak silnou gravitací, že z ní nemůže uniknout ani světlo. Vzniká nejčastěji při zániku velmi hmotné hvězdy, jejíž jádro se vlastní gravitací zhroutí do extrémně malého prostoru. Přestože černé díry nejsou přímo viditelné, vědci je dokážou odhalit díky jejich vlivu na okolní hvězdy, plyn a záření.",
+
+    "secondaryHeading": "Jak černé díry ovlivňují své okolí?",
+    "secondaryText": "Černé díry mohou pohlcovat okolní hmotu a vytvářet akreční disky tvořené extrémně rozpáleným plynem. Některé z nich vypouštějí mohutné výtrysky částic, které se šíří tisíce světelných let daleko. Supermasivní černé díry se nacházejí ve středech většiny galaxií a významně ovlivňují jejich vývoj.",
+
+    "funFact01Heading": "Střed Mléčné dráhy",
+    "funFact01Text": "V centru naší galaxie se nachází supermasivní černá díra Sagittarius A*, která má hmotnost přibližně čtyř milionů Sluncí.",
+
+    "funFact02Heading": "Světlo neuteče",
+    "funFact02Text": "Hranice nazývaná horizont událostí označuje bod, za kterým už nemůže uniknout žádná informace ani světlo.",
+
+    "funFact03Heading": "První skutečný snímek",
+    "funFact03Text": "V roce 2019 astronomové zveřejnili první snímek stínu černé díry díky projektu Event Horizon Telescope."
   },
   {
-    "title": "Exoplanety: Hledání nových světů",
-    "description": "Objev planety mimo naši sluneční soustavu a zjisti, zda jsou obyvatelné.",
+    "title": "Exoplanety",
+    "description": "Objev vzdálené světy za hranicemi naší Sluneční soustavy a zjisti, zda by některé z nich mohly ukrývat život.",
     "imgSource": "../assets/exoPlaneta.svg",
     "href": "/exoplanety",
-    "theme": "#A8D5BA",
-    "type": "DOPLNIT"
+    "theme": "DOPLNIT",
+    "type": "DOPLNIT",
+
+    "mainHeading": "Co jsou exoplanety?",
+    "mainText": "Exoplanety jsou planety obíhající kolem jiných hvězd než našeho Slunce. První potvrzené exoplanety byly objeveny v 90. letech 20. století a od té doby astronomové nalezli tisíce dalších světů. Některé připomínají Zemi, jiné jsou větší než Jupiter nebo obíhají tak blízko své hvězdy, že na jejich povrchu panují extrémní teploty.",
+
+    "secondaryHeading": "Může na exoplanetách existovat život?",
+    "secondaryText": "Vědci se zaměřují především na planety nacházející se v obyvatelné zóně, kde mohou být vhodné podmínky pro existenci kapalné vody. Moderní teleskopy dokážou analyzovat atmosféry některých exoplanet a hledat v nich stopy látek, které by mohly souviset s biologickými procesy. Přesto zatím nemáme důkaz, že by se mimo Zemi život skutečně vyskytoval.",
+
+    "funFact01Heading": "Tisíce nových světů",
+    "funFact01Text": "Astronomové dosud objevili více než pět tisíc potvrzených exoplanet a jejich počet stále roste.",
+
+    "funFact02Heading": "Rok kratší než den",
+    "funFact02Text": "Některé exoplanety oběhnou svou hvězdu za méně než jeden pozemský den.",
+
+    "funFact03Heading": "Druhá Země?",
+    "funFact03Text": "Několik objevených exoplanet má podobnou velikost jako Země a nachází se v obyvatelné zóně své hvězdy."
   },
   {
-    "title": "Temná hmota: Neviditelná síla vesmíru",
-    "description": "Zjisti, jak temná hmota ovlivňuje pohyb galaxií a strukturu vesmíru.",
-    "imgSource": "../assets/temnaHmota.svg",
-    "href": "/temnahmota",
-    "theme": "#F5CBA7",
-    "type": "DOPLNIT"
+    "title": "Temná hmota",
+    "description": "Objev záhadnou látku, která tvoří velkou část vesmíru, přesto ji nedokážeme přímo pozorovat.",
+    "imgSource": "../assets/darkMatter.svg",
+    "href": "/temna-hmota",
+    "theme": "DOPLNIT",
+    "type": "DOPLNIT",
+
+    "mainHeading": "Co je temná hmota?",
+    "mainText": "Temná hmota je neviditelná forma hmoty, která nevyzařuje, nepohlcuje ani neodráží světlo. Přesto astronomové vědí, že existuje, protože její gravitace ovlivňuje pohyb galaxií a dalších kosmických objektů. Bez temné hmoty by se galaxie pohybovaly úplně jinak, než jak je dnes pozorujeme.",
+
+    "secondaryHeading": "Jak víme, že existuje?",
+    "secondaryText": "Přestože temnou hmotu nelze přímo spatřit, její přítomnost lze odhalit pomocí gravitačních účinků. Astronomové pozorují, že galaxie rotují mnohem rychleji, než by odpovídalo množství viditelné hmoty. Dalším důkazem je gravitační čočkování, kdy hmota ohýbá světlo vzdálených objektů více, než by měla samotná viditelná hmota způsobovat.",
+
+    "funFact01Heading": "Většina hmoty ve vesmíru",
+    "funFact01Text": "Odhaduje se, že temná hmota tvoří přibližně 27 % celého vesmíru, zatímco běžná hmota pouze asi 5 %.",
+
+    "funFact02Heading": "Nikdo ji neviděl",
+    "funFact02Text": "Navzdory desítkám let výzkumu se temnou hmotu dosud nepodařilo přímo detekovat.",
+
+    "funFact03Heading": "Drží galaxie pohromadě",
+    "funFact03Text": "Bez gravitačního působení temné hmoty by se mnoho galaxií pravděpodobně rozpadlo."
   },
   {
-    "title": "Gravitace: Síla, která drží vesmír pohromadě",
-    "description": "Prozkoumej, jak gravitace ovlivňuje pohyb planet, hvězd a galaxií.",
-    "imgSource": "../assets/gravitace.svg",
+    "title": "Gravitace",
+    "description": "Zjisti, proč se planety pohybují po oběžných drahách, proč padají předměty k Zemi a jak gravitace formuje celý vesmír.",
+    "imgSource": "../assets/gravity.svg",
     "href": "/gravitace",
-    "theme": "#FAD7A0",
-    "type": "DOPLNIT"
+    "theme": "DOPLNIT",
+    "type": "DOPLNIT",
+
+    "mainHeading": "Co je gravitace?",
+    "mainText": "Gravitace je jedna ze základních sil vesmíru. Působí mezi všemi objekty, které mají hmotnost, a přitahuje je k sobě. Díky gravitaci zůstáváme na povrchu Země, Měsíc obíhá kolem Země a planety kolem Slunce. Přestože jde o nejslabší ze základních sil přírody, na velkých kosmických vzdálenostech hraje rozhodující roli při utváření vesmíru.",
+
+    "secondaryHeading": "Jak gravitace ovlivňuje vesmír?",
+    "secondaryText": "Gravitace je zodpovědná za vznik hvězd, planet, galaxií i obrovských kup galaxií. Soustřeďuje plyn a prach do stále hustších oblastí, kde mohou vznikat nové hvězdy. Podle Einsteinovy obecné teorie relativity gravitace není klasická síla, ale zakřivení časoprostoru způsobené hmotou a energií.",
+
+    "funFact01Heading": "Všechno se přitahuje",
+    "funFact01Text": "Gravitace působí mezi všemi objekty ve vesmíru, dokonce i mezi dvěma lidmi stojícími vedle sebe.",
+
+    "funFact02Heading": "Na Měsíci vážíš méně",
+    "funFact02Text": "Gravitace na Měsíci je přibližně šestkrát slabší než na Zemi, proto bys tam dokázal vyskočit mnohem výš.",
+
+    "funFact03Heading": "Světlo má svou dráhu",
+    "funFact03Text": "Silná gravitace dokáže ohýbat i světlo, což astronomové využívají při pozorování vzdálených galaxií pomocí gravitačních čoček."
   },
   {
-    "title": "Časoprostor: Zakřivení reality",
-    "description": "Zjisti, jak hmota a energie ovlivňují zakřivení časoprostoru.",
-    "imgSource": "../assets/casoprostor.svg",
+    "title": "Časoprostor",
+    "description": "Objev fascinující strukturu vesmíru, ve které jsou prostor a čas propojeny do jednoho celku.",
+    "imgSource": "../assets/spacetime.svg",
     "href": "/casoprostor",
-    "theme": "#D6EAF8",
-    "type": "DOPLNIT"
+    "theme": "DOPLNIT",
+    "type": "DOPLNIT",
+
+    "mainHeading": "Co je časoprostor?",
+    "mainText": "Časoprostor je čtyřrozměrná struktura, která spojuje tři rozměry prostoru s rozměrem času. Tento koncept představil Albert Einstein ve své teorii relativity. Podle ní nejsou prostor a čas oddělené veličiny, ale tvoří propojený celek, který může být ovlivňován hmotou a energií.",
+
+    "secondaryHeading": "Jak se časoprostor zakřivuje?",
+    "secondaryText": "Každý objekt s hmotností deformuje okolní časoprostor. Čím je objekt hmotnější, tím větší je jeho vliv. Právě toto zakřivení vnímáme jako gravitaci. Planety obíhají kolem hvězd proto, že se pohybují po drahách vytvořených zakřivením časoprostoru, nikoliv kvůli neviditelné síle, jak se dříve předpokládalo.",
+
+    "funFact01Heading": "Čas plyne různou rychlostí",
+    "funFact01Text": "V blízkosti velmi hmotných objektů, například černých děr, plyne čas pomaleji než ve vzdálenějších oblastech vesmíru.",
+
+    "funFact02Heading": "GPS využívá relativitu",
+    "funFact02Text": "Navigační satelity musí počítat s efekty zakřivení časoprostoru, jinak by jejich poloha byla každý den nepřesná o několik kilometrů.",
+
+    "funFact03Heading": "Gravitační vlny",
+    "funFact03Text": "Pohyb extrémně hmotných objektů může vytvářet vlnění časoprostoru nazývané gravitační vlny, které byly poprvé přímo detekovány v roce 2015."
   },
   {
     "title": "Hledání mimozemského života",
-    "description": "Jsme ve vesmíru sami? Vědci pátrají po stopách života na vzdálených planetách i v naší Sluneční soustavě.",
-    "imgSource": "../assets/mimozemstan.svg",
-    "href": "/mimozemstan",
-    "theme": "#D6D1C6",
-    "type": "DOPLNIT"
+    "description": "Vydej se po stopách života mimo Zemi a zjisti, jak vědci pátrají po obyvatelných světech ve vesmíru.",
+    "imgSource": "../assets/alienLife.svg",
+    "href": "/hledani-mimozemskeho-zivota",
+    "theme": "DOPLNIT",
+    "type": "DOPLNIT",
+
+    "mainHeading": "Jsme ve vesmíru sami?",
+    "mainText": "Otázka existence mimozemského života patří mezi největší záhady moderní vědy. Vesmír obsahuje miliardy galaxií a každá z nich miliardy hvězd, kolem kterých mohou obíhat planety. Mnoho vědců proto předpokládá, že podmínky pro vznik života nemusí být jedinečné pouze na Zemi. Přesto zatím nemáme žádný potvrzený důkaz o existenci života mimo naši planetu.",
+
+    "secondaryHeading": "Jak vědci pátrají po životě?",
+    "secondaryText": "Astronomové využívají výkonné teleskopy k hledání exoplanet v obyvatelných zónách svých hvězd. Zkoumají složení jejich atmosfér a hledají látky, jako je kyslík, metan nebo vodní pára, které by mohly naznačovat biologické procesy. Do pátrání se zapojují také radioteleskopy v rámci projektů, které hledají možné signály technologicky vyspělých civilizací.",
+
+    "funFact01Heading": "Slavná rovnice",
+    "funFact01Text": "Drakeova rovnice se snaží odhadnout počet inteligentních civilizací, které by mohly existovat v naší galaxii.",
+
+    "funFact02Heading": "Projekt SETI",
+    "funFact02Text": "Organizace SETI již desítky let naslouchá vesmíru a hledá rádiové signály, které by mohly pocházet od mimozemských civilizací.",
+
+    "funFact03Heading": "Oceány pod ledem",
+    "funFact03Text": "Měsíce Europa a Enceladus pravděpodobně ukrývají rozsáhlé oceány kapalné vody pod silnou vrstvou ledu, což z nich dělá slibné kandidáty pro hledání života."
+  },
+  {
+    "title": "Slunce",
+    "description": "Poznej hvězdu, která dává Zemi světlo a teplo a umožňuje existenci života v naší Sluneční soustavě.",
+    "imgSource": "../assets/sun.svg",
+    "href": "/slunce",
+    "theme": "DOPLNIT",
+    "type": "DOPLNIT",
+
+    "mainHeading": "Co je Slunce?",
+    "mainText": "Slunce je hvězda nacházející se ve středu naší Sluneční soustavy. Tvoří více než 99 % její celkové hmotnosti a svou gravitací udržuje planety, měsíce, asteroidy i komety na oběžných drahách. Energii získává jadernou fúzí, při které se vodík přeměňuje na helium. Tato energie se šíří do vesmíru ve formě světla a tepla a umožňuje život na Zemi.",
+
+    "secondaryHeading": "Proč je Slunce pro Zemi tak důležité?",
+    "secondaryText": "Bez Slunce by byla Země zmrzlým a neobyvatelným světem. Sluneční energie pohání počasí, koloběh vody i fotosyntézu rostlin. Slunce zároveň ovlivňuje kosmické počasí, které může působit na družice, komunikační systémy a elektrické sítě. Studium Slunce proto pomáhá nejen porozumět hvězdám, ale také chránit moderní technologie.",
+
+    "funFact01Heading": "Obrovský gigant",
+    "funFact01Text": "Do objemu Slunce by se vešlo přibližně 1,3 milionu planet velikosti Země.",
+
+    "funFact02Heading": "Světlo na cestě",
+    "funFact02Text": "Světlu ze Slunce trvá přibližně 8 minut a 20 sekund, než dorazí na Zemi.",
+
+    "funFact03Heading": "Ještě miliardy let",
+    "funFact03Text": "Slunce je staré asi 4,6 miliardy let a podle odhadů bude zářit ještě přibližně dalších 5 miliard let."
+  },
+  {
+    "title": "Merkur",
+    "description": "Poznej nejmenší a zároveň nejbližší planetu ke Slunci, kde panují extrémní teplotní rozdíly.",
+    "imgSource": "../assets/mercury.svg",
+    "href": "/merkur",
+    "theme": "DOPLNIT",
+    "type": "Planeta",
+
+    "mainHeading": "Nejbližší planeta ke Slunci",
+    "mainText": "Merkur je první planetou Sluneční soustavy a zároveň její nejmenší planetou. Obíhá velmi blízko Slunce, což znamená, že je vystaven intenzivnímu slunečnímu záření. Přestože je nejblíže Slunci, není nejteplejší planetou. Merkur má pouze velmi řídkou atmosféru, která nedokáže zadržovat teplo.",
+
+    "secondaryHeading": "Svět extrémních teplot",
+    "secondaryText": "Na Merkuru mohou denní teploty přesahovat 430 °C, zatímco v noci klesají pod -180 °C. Povrch planety je pokryt krátery podobně jako Měsíc a nese stopy dávných srážek s asteroidy.",
+
+    "funFact01Heading": "Nejkratší rok",
+    "funFact01Text": "Merkur oběhne Slunce za pouhých 88 pozemských dní.",
+
+    "funFact02Heading": "Obří kráter",
+    "funFact02Text": "Na povrchu se nachází Caloris Basin, jeden z největších impaktních kráterů ve Sluneční soustavě.",
+
+    "funFact03Heading": "Led u Slunce",
+    "funFact03Text": "V trvale zastíněných kráterech poblíž pólů byl objeven vodní led."
+  },
+  {
+    "title": "Venuše",
+    "description": "Objev nejžhavější planetu Sluneční soustavy zahalenou pod hustou vrstvou mraků.",
+    "imgSource": "../assets/venus.svg",
+    "href": "/venuse",
+    "theme": "DOPLNIT",
+    "type": "Planeta",
+
+    "mainHeading": "Země v pekelném provedení",
+    "mainText": "Venuše je svou velikostí a složením podobná Zemi, proto bývá označována jako její sesterská planeta. Její hustá atmosféra tvořená převážně oxidem uhličitým však způsobuje extrémní skleníkový efekt, který z ní činí nejteplejší planetu celé Sluneční soustavy.",
+
+    "secondaryHeading": "Svět pod hustými mraky",
+    "secondaryText": "Povrch Venuše je ukryt pod silnou vrstvou mraků kyseliny sírové. Teplota zde dosahuje přibližně 465 °C a tlak je více než 90krát vyšší než na Zemi. Tyto podmínky znemožňují dlouhodobé fungování většiny kosmických sond.",
+
+    "funFact01Heading": "Nejžhavější planeta",
+    "funFact01Text": "Povrch Venuše je teplejší než povrch Merkuru, přestože je dál od Slunce.",
+
+    "funFact02Heading": "Zvláštní rotace",
+    "funFact02Text": "Venuše se otáčí opačným směrem než většina planet.",
+
+    "funFact03Heading": "Den delší než rok",
+    "funFact03Text": "Jedno otočení kolem vlastní osy trvá déle než oběh kolem Slunce."
+  },
+  {
+    "title": "Země",
+    "description": "Poznej náš domovský svět, jedinou známou planetu, na které existuje život.",
+    "imgSource": "../assets/earth.svg",
+    "href": "/zeme",
+    "theme": "DOPLNIT",
+    "type": "Planeta",
+
+    "mainHeading": "Modrá planeta",
+    "mainText": "Země je třetí planetou od Slunce a jediným potvrzeným místem ve vesmíru, kde existuje život. Díky vhodné vzdálenosti od Slunce, ochranné atmosféře a velkému množství kapalné vody poskytuje ideální podmínky pro vznik a rozvoj organismů.",
+
+    "secondaryHeading": "Planeta plná života",
+    "secondaryText": "Na Zemi se nachází rozmanité ekosystémy od hlubokých oceánů až po vysoké horské oblasti. Atmosféra chrání povrch před škodlivým zářením a pomáhá udržovat stabilní klima potřebné pro život.",
+
+    "funFact01Heading": "Voda všude kolem",
+    "funFact01Text": "Přibližně 71 % povrchu Země pokrývají oceány.",
+
+    "funFact02Heading": "Jediný přirozený satelit",
+    "funFact02Text": "Kolem Země obíhá jediný přirozený měsíc, Měsíc.",
+
+    "funFact03Heading": "Neustálý pohyb",
+    "funFact03Text": "Kontinenty se neustále pohybují rychlostí několika centimetrů za rok."
+  },
+  {
+    "title": "Mars",
+    "description": "Objev Rudou planetu, která je jedním z největších kandidátů na budoucí průzkum a kolonizaci lidstvem.",
+    "imgSource": "../assets/mars.svg",
+    "href": "/mars",
+    "theme": "DOPLNIT",
+    "type": "Planeta",
+
+    "mainHeading": "Rudá planeta",
+    "mainText": "Mars je čtvrtou planetou od Slunce a jedním z nejzkoumanějších objektů Sluneční soustavy. Svou charakteristickou červenou barvu získává díky oxidům železa na povrchu. V minulosti zde pravděpodobně tekla voda a existovaly podmínky vhodnější pro život.",
+
+    "secondaryHeading": "Cíl budoucích misí",
+    "secondaryText": "Na Marsu dnes pracují robotická vozítka a sondy, které zkoumají geologii planety a pátrají po stopách dávného života. V budoucnu by se Mars mohl stát první planetou navštívenou lidskou posádkou po Měsíci.",
+
+    "funFact01Heading": "Nejvyšší hora",
+    "funFact01Text": "Olympus Mons je nejvyšší známá sopka ve Sluneční soustavě.",
+
+    "funFact02Heading": "Dva měsíce",
+    "funFact02Text": "Mars má dva malé měsíce nazvané Phobos a Deimos.",
+
+    "funFact03Heading": "Prachové bouře",
+    "funFact03Text": "Na Marsu mohou vznikat bouře, které pokryjí prachem téměř celou planetu."
+  },
+  {
+    "title": "Jupiter",
+    "description": "Poznej největší planetu Sluneční soustavy a její bouřlivou atmosféru plnou gigantických vírů.",
+    "imgSource": "../assets/jupiter.svg",
+    "href": "/jupiter",
+    "theme": "DOPLNIT",
+    "type": "Planeta",
+
+    "mainHeading": "Král planet",
+    "mainText": "Jupiter je největší planeta Sluneční soustavy a plynný obr složený převážně z vodíku a helia. Jeho obrovská gravitace ovlivňuje mnoho těles ve Sluneční soustavě a chrání vnitřní planety před některými asteroidy a kometami.",
+
+    "secondaryHeading": "Bouřlivá atmosféra",
+    "secondaryText": "Atmosféru Jupiteru tvoří barevné pásy mraků a mohutné bouře. Nejznámější z nich je Velká rudá skvrna, která zuří nepřetržitě již stovky let a je větší než samotná Země.",
+
+    "funFact01Heading": "Největší planeta",
+    "funFact01Text": "Do objemu Jupiteru by se vešlo více než 1 300 Zemí.",
+
+    "funFact02Heading": "Desítky měsíců",
+    "funFact02Text": "Jupiter má více než 90 známých měsíců.",
+
+    "funFact03Heading": "Ochránce Země",
+    "funFact03Text": "Jeho silná gravitace často odklání nebo zachycuje nebezpečné komety."
+  },
+  {
+    "title": "Saturn",
+    "description": "Prozkoumej planetu obklopenou nádherným systémem prstenců viditelných i menšími teleskopy.",
+    "imgSource": "../assets/saturn.svg",
+    "href": "/saturn",
+    "theme": "DOPLNIT",
+    "type": "Planeta",
+
+    "mainHeading": "Pán prstenců",
+    "mainText": "Saturn je druhým největším plynným obrem Sluneční soustavy. Je známý především svými rozsáhlými prstenci složenými převážně z ledu a kamenných částic. Přestože i jiné planety mají prstence, žádné nejsou tak výrazné jako Saturnovy.",
+
+    "secondaryHeading": "Svět měsíců",
+    "secondaryText": "Saturn má desítky měsíců různých velikostí. Nejznámější z nich je Titan, který disponuje hustou atmosférou a jezery kapalných uhlovodíků.",
+
+    "funFact01Heading": "Lehký obr",
+    "funFact01Text": "Saturn má tak nízkou hustotu, že by teoreticky plaval na vodě.",
+
+    "funFact02Heading": "Prstence z ledu",
+    "funFact02Text": "Většinu Saturnových prstenců tvoří ledové částice.",
+
+    "funFact03Heading": "Titan",
+    "funFact03Text": "Titan je jediným měsícem ve Sluneční soustavě s hustou atmosférou podobnou té planetární."
+  },
+  {
+    "title": "Uran",
+    "description": "Poznej ledového obra, který se od ostatních planet liší neobvyklým sklonem své osy.",
+    "imgSource": "../assets/uranus.svg",
+    "href": "/uran",
+    "theme": "DOPLNIT",
+    "type": "Planeta",
+
+    "mainHeading": "Planeta na boku",
+    "mainText": "Uran je sedmou planetou od Slunce a patří mezi ledové obry. Jeho nejzajímavější vlastností je extrémní náklon rotační osy, díky kterému se zdá, že planeta obíhá téměř naležato.",
+
+    "secondaryHeading": "Chladný a vzdálený svět",
+    "secondaryText": "Atmosféra Uranu obsahuje metan, který pohlcuje červené světlo a dává planetě její typickou modrozelenou barvu. Uran patří mezi nejchladnější planety Sluneční soustavy.",
+
+    "funFact01Heading": "Rotace na boku",
+    "funFact01Text": "Osa Uranu je nakloněna přibližně o 98 stupňů.",
+
+    "funFact02Heading": "Ledový obr",
+    "funFact02Text": "V nitru planety se nachází velké množství vody, amoniaku a metanu.",
+
+    "funFact03Heading": "Má prstence",
+    "funFact03Text": "Přestože jsou méně nápadné, Uran má vlastní systém prstenců."
+  },
+  {
+    "title": "Neptun",
+    "description": "Vydej se k nejvzdálenější planetě Sluneční soustavy, kde vanou nejsilnější větry známé vědě.",
+    "imgSource": "../assets/neptune.svg",
+    "href": "/neptun",
+    "theme": "DOPLNIT",
+    "type": "Planeta",
+
+    "mainHeading": "Poslední planeta Sluneční soustavy",
+    "mainText": "Neptun je osmou a nejvzdálenější planetou od Slunce. Patří mezi ledové obry a díky obsahu metanu získává krásné modré zbarvení. Byl objeven na základě matematických výpočtů dříve, než byl skutečně pozorován teleskopem.",
+
+    "secondaryHeading": "Svět extrémních větrů",
+    "secondaryText": "Navzdory velké vzdálenosti od Slunce je atmosféra Neptunu velmi aktivní. Vyskytují se zde bouře a větry dosahující rychlostí přes 2 000 kilometrů za hodinu, což jsou jedny z nejrychlejších větrů ve Sluneční soustavě.",
+
+    "funFact01Heading": "Matematický objev",
+    "funFact01Text": "Neptun byl nejprve vypočítán matematiky a teprve poté nalezen teleskopem.",
+
+    "funFact02Heading": "Nejrychlejší větry",
+    "funFact02Text": "Některé větry v atmosféře Neptunu překračují rychlost zvuku na Zemi.",
+
+    "funFact03Heading": "Měsíc Triton",
+    "funFact03Text": "Triton obíhá kolem Neptunu opačným směrem než většina měsíců ve Sluneční soustavě."
+  },
+  {
+    "title": "Měsíc",
+    "description": "Prozkoumej jediný přirozený satelit Země, který ovlivňuje oceány, osvětluje noční oblohu a inspiruje lidstvo po tisíce let.",
+    "imgSource": "../assets/moon.svg",
+    "href": "/mesic",
+    "theme": "DOPLNIT",
+    "type": "DOPLNIT",
+
+    "mainHeading": "Náš nejbližší kosmický soused",
+    "mainText": "Měsíc je jediným přirozeným satelitem Země a zároveň nejbližším vesmírným tělesem, které lidé navštívili. Obíhá kolem Země ve vzdálenosti přibližně 384 400 kilometrů a jeho gravitace významně ovlivňuje naši planetu. Díky své velikosti a blízkosti hraje klíčovou roli při stabilizaci zemské osy, což pomáhá udržovat dlouhodobě stabilní klima.",
+
+    "secondaryHeading": "Proč je Měsíc důležitý?",
+    "secondaryText": "Měsíc způsobuje příliv a odliv oceánů prostřednictvím gravitační síly působící na Zemi. Je také jediným cizím světem, na kterém lidé dosud stanuli. Povrch Měsíce je pokryt krátery, horami a oblastmi ztuhlé lávy, které vznikaly během miliard let dlouhé historie Sluneční soustavy. V současnosti se opět stává cílem kosmických misí, které mají připravit cestu k trvalé lidské přítomnosti.",
+
+    "funFact01Heading": "Stopy stále existují",
+    "funFact01Text": "Stopy astronautů z misí Apollo mohou na Měsíci vydržet miliony let, protože zde téměř neexistuje eroze ani počasí.",
+
+    "funFact02Heading": "Vždy stejná strana",
+    "funFact02Text": "Měsíc se otáčí kolem své osy stejně dlouho, jako oběhne Zemi, proto z naší planety vidíme stále téměř stejnou polovinu jeho povrchu.",
+
+    "funFact03Heading": "Pomalu se vzdaluje",
+    "funFact03Text": "Měsíc se od Země každý rok vzdálí přibližně o 3,8 centimetru."
   }
 ]

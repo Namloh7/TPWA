@@ -1,0 +1,100 @@
+---
+import "../styles/style.css";
+const {mainHeading, mainText, secondaryHeading, secondaryText, funFact01Heading, funFact01Text, funFact02Heading, funFact02Text, funFact03Heading, funFact03Text} = Astro.props;
+---
+<div class = "article__container container">
+    <section class = "sidebar">
+        <p>V tomto článku</p>
+        <hr/>
+        <ul class = "sidebar__list">
+            <li><a href = "#mainArticle" class = "sidebar__link">{mainHeading}</a></li>
+            <li><a href = "#secondaryArticle" class = "sidebar__link">{secondaryHeading}</a></li>
+            <li><a href = "#funFacts" class = "sidebar__link">Zajímavé fakty</a></li>
+        </ul>
+        <hr/>
+    </section>
+    <section class = "article__content">
+        <aside class = "article__aside" id = "mainArticle">
+            <h2 class = "article__heading">{mainHeading}</h2>
+            <p class = "article__description">{mainText}</p>
+             <hr/>
+        </aside>
+        
+        <aside class = "article__aside" id = "secondaryArticle">
+            <h2 class = "article__heading">{secondaryHeading}</h2>
+            <p class = "article__description">{secondaryText}</p>
+            <hr/>
+        </aside>
+        
+        <aside class = "funFacts__container" id = "funFacts">
+            <span class = "funFact__container">
+                <p>01</p>
+                <h2 class = "article__heading">{funFact01Heading}</h2>
+                <p class = "article__description">{funFact01Text}</p>
+            </span>
+            <span class = "funFact__container">
+                <p>02</p>
+                <h2 class = "article__heading">{funFact02Heading}</h2>
+                <p class = "article__description">{funFact02Text}</p>
+            </span>
+            <span class = "funFact__container">
+                <p>03</p>
+                <h2 class = "article__heading">{funFact03Heading}</h2>
+                <p class = "article__description">{funFact03Text}</p>
+            </span>
+        </aside>
+
+    </section>
+</div>
+<style>
+.article__container{
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    gap: 4rem;
+}
+.article__content{
+    display: flex;
+    flex-direction: column;
+    padding: 50px 0;
+    gap: 5rem;
+}
+.funFacts__container{
+    display: flex;
+    gap: 2rem;
+}
+.sidebar{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding-top: 25px;
+}
+.sidebar__link{
+    text-decoration: none;
+    color: black;
+    
+}
+.sidebar__list{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.article__heading{
+    font-size: 1.5rem;
+    font-family: "IBM Plex Mono", monospace;
+}
+.article__description{
+padding: 2rem 0;
+line-height: 1.5;
+font-family: "Inter", sans-serif;
+color: rgb(112, 111, 111);
+}
+.funFact__container{
+display:flex;
+flex-direction: column;
+gap:10px;
+border-bottom: 1px solid #292a28;
+}
+
+
+</style>
+
