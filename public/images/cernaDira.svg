@@ -1,31 +1,17 @@
-<svg width="600" height="340" viewBox="0 0 600 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="200" cy="200" r="45" fill="#000000"/>
 
-  <!-- Accretion rings -->
-  <ellipse cx="300" cy="170" rx="210" ry="90" stroke="#000000" stroke-width="2"/>
-  <ellipse cx="300" cy="170" rx="180" ry="75" stroke="#000000" stroke-width="2"/>
-  <ellipse cx="300" cy="170" rx="150" ry="60" stroke="#000000" stroke-width="2"/>
+    <ellipse cx="200" cy="200" rx="95" ry="35"/>
+    <ellipse cx="200" cy="200" rx="125" ry="50"/>
 
-  <!-- Distorted spacetime rings -->
-  <path d="M120 170C120 130 200 110 300 110C400 110 480 130 480 170"
-        stroke="#000000"
-        stroke-width="2"/>
+    <path d="M115 125C145 90 185 75 200 75"/>
+    <path d="M285 275C255 310 215 325 200 325"/>
 
-  <path d="M120 170C120 210 200 230 300 230C400 230 480 210 480 170"
-        stroke="#000000"
-        stroke-width="2"/>
+    <path d="M100 165C135 145 160 150 180 170"/>
+    <path d="M300 235C265 255 240 250 220 230"/>
 
-  <!-- Black hole -->
-  <circle cx="300" cy="170" r="72" fill="#000000"/>
-
-  <!-- Photon ring -->
-  <circle cx="300" cy="170" r="82" stroke="#000000" stroke-width="2"/>
-
-  <!-- Orbiting particles -->
-  <circle cx="200" cy="130" r="6" fill="#000000"/>
-  <circle cx="430" cy="185" r="8" fill="#000000"/>
-  <circle cx="350" cy="100" r="4" fill="#000000"/>
-
-  <!-- Tiny star -->
-  <circle cx="145" cy="95" r="3" fill="#000000"/>
-
+    <circle cx="90" cy="150" r="8" fill="#000000" stroke="none"/>
+    <circle cx="315" cy="250" r="8" fill="#000000" stroke="none"/>
+  </g>
 </svg>

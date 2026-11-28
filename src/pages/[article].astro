@@ -1,0 +1,41 @@
+---
+import  BaseLayout  from "../layouts/BaseLayout.astro";
+import cards from "../data/dataCards.json"
+import HeroOverlay from "../components/HeroOverlay.astro"
+import Article from "../components/Article.astro"
+
+export async function getStaticPaths() {
+  return cards.map((card) => ({
+    params: {
+      article: card.href.replace("/", "")
+    },
+    props: {
+      card
+    }
+  }));
+}
+
+const { card } = Astro.props;
+console.log(Astro.props);
+---
+
+<BaseLayout>
+  <HeroOverlay
+    title={card.title}
+    description={card.description}
+    theme={card.theme}
+    imgSource={card.imgSource}
+  />
+  <Article
+    mainHeading={card.mainHeading}
+    mainText={card.mainText}
+    secondaryHeading={card.secondaryHeading}
+    secondaryText={card.secondaryText}
+    funFact01Heading={card.funFact01Heading}
+    funFact01Text={card.funFact01Text}
+    funFact02Heading={card.funFact02Heading}
+    funFact02Text={card.funFact02Text}
+    funFact03Heading={card.funFact03Heading}
+    funFact03Text={card.funFact03Text}
+  />
+</BaseLayout>

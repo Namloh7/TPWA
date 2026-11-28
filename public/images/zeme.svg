@@ -1,0 +1,17 @@
+<svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+
+    <circle cx="200" cy="200" r="85"/>
+
+    <path d="M145 150C165 135 190 140 200 160C185 180 165 185 150 170Z"/>
+    <path d="M235 145C260 150 270 175 255 195C235 205 220 190 220 170Z"/>
+    <path d="M170 230C190 220 215 225 225 245C210 265 185 270 165 255Z"/>
+
+    <path d="M125 190C155 175 190 175 220 190"/>
+    <path d="M180 125C215 120 245 135 265 160"/>
+    <path d="M140 270C175 285 225 285 260 265"/>
+
+    <circle cx="200" cy="200" r="105" opacity="0.4"/>
+
+  </g>
+</svg>
