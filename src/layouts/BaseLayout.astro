@@ -17,6 +17,12 @@ import Footer from "../components/Footer.astro"
 		<title>Nebulon</title>
 	</head>
 	<body>
+		<script is:inline>
+			try {
+				const theme = localStorage.getItem('theme');
+				if (theme) document.body.classList.add(theme);
+			} catch {}
+		</script>
 		<Header/>
 		<slot />
 		<Footer/>

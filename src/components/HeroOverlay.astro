@@ -4,14 +4,14 @@ import "../styles/style.css";
 const {title, description, theme, imgSource} = Astro.props;
 ---
 <section class="hero--overlay container" style={`background-color: ${theme};`}>
-    <aside class="hero--overlay__content">
+    <div class="hero--overlay__content">
         <h1 class="hero--overlay__title">{title}</h1>
         <p class="hero--overlay__description">{description}</p>
-    </aside>
+    </div>
   
-    <aside class="hero--overlay__content">
+    <div class="hero--overlay__content">
         <img class="hero--overlay__image" src={imgSource} alt={title} />
-    </aside>
+    </div>
   
 </section>
 

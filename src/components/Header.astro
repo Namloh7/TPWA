@@ -1,19 +1,62 @@
 ---
 import "../styles/style.css"
-import logoDark from "../assets/logoDark.png"
-import moon from "../assets/moon.png"
+
+
 ---
 <header class = "header__container container">
     <div class = "logo__container">
-        <a href = "/"><img src= {logoDark.src} alt=""  class = "logo header__link"></a>
+        <a href = "/"><img src= "/images/logoDark.png" alt=""  class = "icon header__link" id = "nebulon-logo"></a>
         <h1 class = "header__title">nebulon</h1>
         <small class = "header__small">Vesmírné dobrodružství</small>
-        
     </div>
-    <a href=""><img src= {moon.src} alt="" 
-        class = "icon">
-    </a>    
-</header>
 
+	<button class = "theme-button" >
+		<img src= /images/moon.png alt="Přepnout motiv" id = "theme-toggle" class = "icon">
+	</button>
+	<script>
+		const icon = document.getElementById("theme-toggle");
+		const logo = document.getElementById("nebulon-logo");
+
+		const savedTheme = localStorage.getItem("theme");
+
+		if (savedTheme === "dark") {
+			document.documentElement.classList.add("dark");
+			if(logo instanceof HTMLImageElement) {
+				logo.src = "/images/logoLight.png";
+			}
+		} else if (savedTheme === null) {
+			const prefersDark = window.matchMedia(
+			"(prefers-color-scheme: dark)"
+			).matches;
+
+			if (prefersDark) {
+				document.documentElement.classList.add("dark");
+				if(logo instanceof HTMLImageElement) {
+				logo.src = "/images/logoLight.png";
+				}
+			}
+		}
+
+
+		if (icon instanceof HTMLImageElement) {
+		icon.addEventListener("click", () => {
+			document.documentElement.classList.toggle("dark");
+
+			if (document.documentElement.classList.contains("dark")) {
+			icon.src = "/images/sun.png";
+			if(logo instanceof HTMLImageElement) {
+				logo.src = "/images/logoLight.png";
+			}
+			} else {
+			icon.src = "/images/moon.png";
+			if(logo instanceof HTMLImageElement) {
+				logo.src = "/images/logoDark.png";
+			}
+			}
+		});
+		}
+	</script>
+        
+</header>
 
 
