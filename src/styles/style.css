@@ -1,4 +1,4 @@
-@layer reset, tokens, base, components;
+@layer reset, tokens, base, components, utilities;
 
 @import "article.css" layer(components);
 @import "card.css" layer(components);
@@ -7,6 +7,7 @@
 @import "layout.css" layer(base);
 @import "reset.css" layer(reset);
 @import "tokens.css" layer(tokens);
+@import "utilities.css" layer(utilities);
 
 /* je nutná utils, můžu to mít v hero
   button padding
@@ -14,7 +15,3 @@
   může být theme toggle ikonka ne button
   
 */
-
-.card__wrapper:hover {
-  transform: scale(1.05);
-}

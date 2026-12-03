@@ -6,6 +6,8 @@
     "href": "/cerneDira",
     "theme": "#C3B6E8",
     "type": "Vesmír",
+    "alt": "Obrázek černé díry, která pohlcuje okolní hmotu a záření.",
+    "filter": "vesmir",
 
     "mainHeading": "Co je černá díra?",
     "mainText": "Černá díra je oblast vesmíru s tak silnou gravitací, že z ní nemůže uniknout ani světlo. Vzniká nejčastěji při zániku velmi hmotné hvězdy, jejíž jádro se vlastní gravitací zhroutí do extrémně malého prostoru. Přestože černé díry nejsou přímo viditelné, vědci je dokážou odhalit díky jejich vlivu na okolní hvězdy, plyn a záření.",
@@ -29,6 +31,8 @@
     "href": "/exoplanety",
     "theme": "#BFDDB8",
     "type": "Vesmír",
+    "alt": "Obrázek exoplanety obíhající kolem jiné hvězdy.",
+    "filter": "vesmir",
 
     "mainHeading": "Co jsou exoplanety?",
     "mainText": "Exoplanety jsou planety obíhající kolem jiných hvězd než našeho Slunce. První potvrzené exoplanety byly objeveny v 90. letech 20. století a od té doby astronomové nalezli tisíce dalších světů. Některé připomínají Zemi, jiné jsou větší než Jupiter nebo obíhají tak blízko své hvězdy, že na jejich povrchu panují extrémní teploty.",
@@ -52,6 +56,8 @@
     "href": "/temnahmota",
     "theme": "#D8D3CB",
     "type": "Vesmír",
+    "alt": "Obrázek znázorňující temnou hmotu, která ovlivňuje pohyb galaxií.",
+    "filter": "vesmir",
 
     "mainHeading": "Co je temná hmota?",
     "mainText": "Temná hmota je neviditelná forma hmoty, která nevyzařuje, nepohlcuje ani neodráží světlo. Přesto astronomové vědí, že existuje, protože její gravitace ovlivňuje pohyb galaxií a dalších kosmických objektů. Bez temné hmoty by se galaxie pohybovaly úplně jinak, než jak je dnes pozorujeme.",
@@ -75,6 +81,8 @@
     "href": "/gravitace",
     "theme": "#BFD4DD",
     "type": "Vesmír",
+    "alt": "Obrázek znázorňující gravitaci, která přitahuje objekty k sobě.",
+    "filter": "vesmir",
 
     "mainHeading": "Co je gravitace?",
     "mainText": "Gravitace je jedna ze základních sil vesmíru. Působí mezi všemi objekty, které mají hmotnost, a přitahuje je k sobě. Díky gravitaci zůstáváme na povrchu Země, Měsíc obíhá kolem Země a planety kolem Slunce. Přestože jde o nejslabší ze základních sil přírody, na velkých kosmických vzdálenostech hraje rozhodující roli při utváření vesmíru.",
@@ -98,6 +106,8 @@
     "href": "/casoprostor",
     "theme": "#C9C7E8",
     "type": "Vesmír",
+    "alt": "Obrázek znázorňující zakřivení časoprostoru kolem hmotného objektu.",
+    "filter": "vesmir",
 
     "mainHeading": "Co je časoprostor?",
     "mainText": "Časoprostor je čtyřrozměrná struktura, která spojuje tři rozměry prostoru s rozměrem času. Tento koncept představil Albert Einstein ve své teorii relativity. Podle ní nejsou prostor a čas oddělené veličiny, ale tvoří propojený celek, který může být ovlivňován hmotou a energií.",
@@ -121,6 +131,8 @@
     "href": "/mimozemstan",
     "theme": "#D4DCCD",
     "type": "Vesmír",
+    "alt": "Obrázek znázorňující hledání mimozemského života ve vesmíru.",
+    "filter": "vesmir",
 
     "mainHeading": "Jsme ve vesmíru sami?",
     "mainText": "Otázka existence mimozemského života patří mezi největší záhady moderní vědy. Vesmír obsahuje miliardy galaxií a každá z nich miliardy hvězd, kolem kterých mohou obíhat planety. Mnoho vědců proto předpokládá, že podmínky pro vznik života nemusí být jedinečné pouze na Zemi. Přesto zatím nemáme žádný potvrzený důkaz o existenci života mimo naši planetu.",
@@ -144,6 +156,8 @@
     "href": "/slunce",
     "theme": "#F2D7A1",
     "type": "Ostatní",
+    "alt": "Obrázek Slunce, které je hvězdou ve středu naší Sluneční soustavy.",
+    "filter": "vse",
 
     "mainHeading": "Co je Slunce?",
     "mainText": "Slunce je hvězda nacházející se ve středu naší Sluneční soustavy. Tvoří více než 99 % její celkové hmotnosti a svou gravitací udržuje planety, měsíce, asteroidy i komety na oběžných drahách. Energii získává jadernou fúzí, při které se vodík přeměňuje na helium. Tato energie se šíří do vesmíru ve formě světla a tepla a umožňuje život na Zemi.",
@@ -167,6 +181,8 @@
     "href": "/merkur",
     "theme": "#DCC7B9",
     "type": "Planeta",
+    "alt": "Obrázek Merkuru, nejmenší planety Sluneční soustavy, která obíhá velmi blízko Slunci.",
+    "filter": "planety",
 
     "mainHeading": "Nejbližší planeta ke Slunci",
     "mainText": "Merkur je první planetou Sluneční soustavy a zároveň její nejmenší planetou. Obíhá velmi blízko Slunce, což znamená, že je vystaven intenzivnímu slunečnímu záření. Přestože je nejblíže Slunci, není nejteplejší planetou. Merkur má pouze velmi řídkou atmosféru, která nedokáže zadržovat teplo.",
@@ -190,6 +206,8 @@
     "href": "/venuse",
     "theme": "#E5CDD0",
     "type": "Planeta",
+    "alt": "Obrázek Venuše, planety s hustou atmosférou a extrémními teplotami.",
+    "filter": "planety",
 
     "mainHeading": "Země v pekelném provedení",
     "mainText": "Venuše je svou velikostí a složením podobná Zemi, proto bývá označována jako její sesterská planeta. Její hustá atmosféra tvořená převážně oxidem uhličitým však způsobuje extrémní skleníkový efekt, který z ní činí nejteplejší planetu celé Sluneční soustavy.",
@@ -213,6 +231,8 @@
     "href": "/zeme",
     "theme": "#BFD6C8",
     "type": "Planeta",
+    "alt": "Obrázek Země, planety s rozmanitými ekosystémy a vhodnými podmínkami pro život.",
+    "filter": "planety",
 
     "mainHeading": "Modrá planeta",
     "mainText": "Země je třetí planetou od Slunce a jediným potvrzeným místem ve vesmíru, kde existuje život. Díky vhodné vzdálenosti od Slunce, ochranné atmosféře a velkému množství kapalné vody poskytuje ideální podmínky pro vznik a rozvoj organismů.",
@@ -236,6 +256,8 @@
     "href": "/mars",
     "theme": "#E3B48E",
     "type": "Planeta",
+    "alt": "Obrázek Marsu, planety s charakteristickou červenou barvou a známými geologickými útvary.",
+    "filter": "planety",
 
     "mainHeading": "Rudá planeta",
     "mainText": "Mars je čtvrtou planetou od Slunce a jedním z nejzkoumanějších objektů Sluneční soustavy. Svou charakteristickou červenou barvu získává díky oxidům železa na povrchu. V minulosti zde pravděpodobně tekla voda a existovaly podmínky vhodnější pro život.",
@@ -259,6 +281,8 @@
     "href": "/jupiter",
     "theme": "#D4C3B5",
     "type": "Planeta",
+    "alt": "Obrázek Jupiteru, největší planety Sluneční soustavy, s charakteristickými pásy mraků a Velkou rudou skvrnou.",
+    "filter": "planety",
 
     "mainHeading": "Král planet",
     "mainText": "Jupiter je největší planeta Sluneční soustavy a plynný obr složený převážně z vodíku a helia. Jeho obrovská gravitace ovlivňuje mnoho těles ve Sluneční soustavě a chrání vnitřní planety před některými asteroidy a kometami.",
@@ -282,6 +306,8 @@
     "href": "/saturn",
     "theme": "#E8D9B8",
     "type": "Planeta",
+    "alt": "Obrázek Saturnu, planety s výraznými prstenci složenými z ledu a kamenných částic.",
+    "filter": "planety",
 
     "mainHeading": "Pán prstenců",
     "mainText": "Saturn je druhým největším plynným obrem Sluneční soustavy. Je známý především svými rozsáhlými prstenci složenými převážně z ledu a kamenných částic. Přestože i jiné planety mají prstence, žádné nejsou tak výrazné jako Saturnovy.",
@@ -305,6 +331,8 @@
     "href": "/uran",
     "theme": "#AFC7CC",
     "type": "Planeta",
+    "alt": "Obrázek Uranu, planety s modrozelenou barvou a extrémně nakloněnou rotační osou.",
+    "filter": "planety",
 
     "mainHeading": "Planeta na boku",
     "mainText": "Uran je sedmou planetou od Slunce a patří mezi ledové obry. Jeho nejzajímavější vlastností je extrémní náklon rotační osy, díky kterému se zdá, že planeta obíhá téměř naležato.",
@@ -328,6 +356,8 @@
     "href": "/neptun",
     "theme": "#C3B6E8",
     "type": "Planeta",
+    "alt": "Obrázek Neptunu, planety s intenzivně modrou barvou a extrémními větry.",
+    "filter": "planety",
 
     "mainHeading": "Poslední planeta Sluneční soustavy",
     "mainText": "Neptun je osmou a nejvzdálenější planetou od Slunce. Patří mezi ledové obry a díky obsahu metanu získává krásné modré zbarvení. Byl objeven na základě matematických výpočtů dříve, než byl skutečně pozorován teleskopem.",
@@ -351,6 +381,8 @@
     "href": "/mesic",
     "theme": "#D8D3CB",
     "type": "Ostatní",
+    "alt": "Obrázek Měsíce, jediného přirozeného satelitu Země, který ovlivňuje příliv a odliv oceánů.",
+    "filter": "vse",
 
     "mainHeading": "Náš nejbližší kosmický soused",
     "mainText": "Měsíc je jediným přirozeným satelitem Země a zároveň nejbližším vesmírným tělesem, které lidé navštívili. Obíhá kolem Země ve vzdálenosti přibližně 384 400 kilometrů a jeho gravitace významně ovlivňuje naši planetu. Díky své velikosti a blízkosti hraje klíčovou roli při stabilizaci zemské osy, což pomáhá udržovat dlouhodobě stabilní klima.",

@@ -1,15 +1,15 @@
 ---
-const {imgSource, title, description, href , theme , type} = Astro.props
+const {imgSource, title, description, href , theme , type, alt, filter} = Astro.props
 
 ---
-<a href={href}>
-    <div class = "card__wrapper">
+<a href={href} class = "card" data-type={filter}>
+    <div class = "card__container" >
         <aside class = "card__img__container" style = {`background-color: ${theme}`}>
-            <img src={imgSource} alt="" class = "card__img">    
+            <img src={imgSource} alt={alt} class = "card__img">    
         </aside>
 
         <p class = "card__description card__content">{type}</p>
-        <h2 class = "card__title card__content">{title}</h2>
+        <h3 class = "card__title card__content">{title}</h3>
         <p class = "card__description card__content">{description}</p>
         
     </div>

@@ -3,10 +3,10 @@ import "../styles/style.css"
 
 
 ---
-<header class = "header__container container">
-    <div class = "logo__container">
-        <a href = "/"><img src= "/images/logoDark.png" alt=""  class = "icon header__link" id = "nebulon-logo"></a>
-        <h1 class = "header__title">nebulon</h1>
+<header class = "header container">
+    <div class = "header__branding">
+        <a href = "/"><img src= "/images/logoDark.png" alt="Nebulon logo"  class = "icon header__link" id = "nebulon-logo"></a>
+        <a href = "/"><p class = "header__title">nebulon</p></a>
         <small class = "header__small">Vesmírné dobrodružství</small>
     </div>
 
@@ -24,17 +24,23 @@ import "../styles/style.css"
 			if(logo instanceof HTMLImageElement) {
 				logo.src = "/images/logoLight.png";
 			}
+			if(icon instanceof HTMLImageElement) {
+				icon.src = "/images/sun.png";
+			}
+
 		} else if (savedTheme === null) {
-			const prefersDark = window.matchMedia(
-			"(prefers-color-scheme: dark)"
-			).matches;
+			const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
 
 			if (prefersDark) {
 				document.documentElement.classList.add("dark");
 				if(logo instanceof HTMLImageElement) {
 				logo.src = "/images/logoLight.png";
 				}
+				if(icon instanceof HTMLImageElement) {
+				icon.src = "/images/sun.png";
 			}
+			}
+			
 		}
 
 
@@ -47,10 +53,16 @@ import "../styles/style.css"
 			if(logo instanceof HTMLImageElement) {
 				logo.src = "/images/logoLight.png";
 			}
+			if(icon instanceof HTMLImageElement) {
+				icon.src = "/images/sun.png";
+			}
 			} else {
 			icon.src = "/images/moon.png";
 			if(logo instanceof HTMLImageElement) {
 				logo.src = "/images/logoDark.png";
+			}
+			if(icon instanceof HTMLImageElement) {
+				icon.src = "/images/moon.png";
 			}
 			}
 		});

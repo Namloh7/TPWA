@@ -1,0 +1,17 @@
+---
+import "../styles/style.css";
+
+const {title, description, theme, imgSource} = Astro.props;
+---
+<section class="hero hero--article container" style={`background-color: ${theme};`}>
+    <div class="hero--article__content">
+        <h1 class="hero--article__title">{title}</h1>
+        <p class="hero--article__description">{description}</p>
+    </div>
+  
+    <div class="hero--article__content">
+        <img class="hero--article__image" src={imgSource} alt={title} />
+    </div>
+  
+</section>
+

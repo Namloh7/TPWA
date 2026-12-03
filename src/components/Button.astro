@@ -1,5 +1,5 @@
 ---
 import "../styles/style.css";
-const {text} = Astro.props;
+const {text, filter, active = false} = Astro.props;
 --- 
-<button class="btn--featured">{text}</button>
+<button class={`btn ${active ? "btn--active" : ""}`} data-filter={filter}>{text}</button>

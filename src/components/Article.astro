@@ -3,46 +3,65 @@ import "../styles/style.css";
 const {mainHeading, mainText, secondaryHeading, secondaryText, funFact01Heading, funFact01Text, funFact02Heading, funFact02Text, funFact03Heading, funFact03Text} = Astro.props;
 ---
 <div class = "article__container container">
-    <section class = "sidebar">
-        <p>V tomto článku</p>
-        <hr/>
-        <ul class = "sidebar__list">
-            <li><a href = "#mainArticle" class = "sidebar__link">{mainHeading}</a></li>
-            <li><a href = "#secondaryArticle" class = "sidebar__link">{secondaryHeading}</a></li>
-            <li><a href = "#funFacts" class = "sidebar__link">Zajímavé fakty</a></li>
-        </ul>
-        <hr/>
-    </section>
+    <aside class="sidebar">
+  <nav>
+    <details>
+      <summary class="sidebar__text">V tomto článku</summary>
+      
+      <hr />
+
+      <ul class="sidebar__list">
+        <li>
+          <a href="#mainArticle" class="sidebar__link">
+            {mainHeading}
+          </a>
+        </li>
+        <li>
+          <a href="#secondaryArticle" class="sidebar__link">
+            {secondaryHeading}
+          </a>
+        </li>
+        <li>
+          <a href="#funFacts" class="sidebar__link">
+            Zajímavé fakty
+          </a>
+        </li>
+      </ul>
+
+      <hr />
+    </details>
+  </nav>
+</aside>
     <section class = "article__content">
-        <aside class = "article__aside" id = "mainArticle">
+        <div class = "article__aside" id = "mainArticle">
             <h2 class = "article__heading">{mainHeading}</h2>
             <p class = "article__description">{mainText}</p>
              <hr/>
-        </aside>
+        </div>
         
-        <aside class = "article__aside" id = "secondaryArticle">
+        <div class = "article__aside" id = "secondaryArticle">
             <h2 class = "article__heading">{secondaryHeading}</h2>
             <p class = "article__description">{secondaryText}</p>
             <hr/>
-        </aside>
+        </div>
         
-        <aside class = "funFacts__container" id = "funFacts">
-            <span class = "funFact">
+        <section class = "fun-facts" id = "funFacts">
+            <div class = "fun-fact">
                 <p class = "article__description">01</p>
                 <h2 class = "article__heading">{funFact01Heading}</h2>
                 <p class = "article__description">{funFact01Text}</p>
-            </span>
-            <span class = "funFact">
+            </div>
+            <div class = "fun-fact">
                 <p class = "article__description">02</p>
                 <h2 class = "article__heading">{funFact02Heading}</h2>
                 <p class = "article__description">{funFact02Text}</p>
-            </span>
-            <span class = "funFact">
+            </div>
+            <div class = "fun-fact">
                 <p class = "article__description">03</p>
                 <h2 class = "article__heading">{funFact03Heading}</h2>
                 <p class = "article__description">{funFact03Text}</p>
-            </span>
-        </aside>
+            </div>
+        </section>
 
     </section>
 </div>

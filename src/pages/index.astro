@@ -4,6 +4,7 @@ import "../styles/style.css"
  import BaseLayout from "../layouts/BaseLayout.astro"
  import Card from "../components/Card.astro"
  import Hero from "../components/Hero.astro"
+ import Button from "../components/Button.astro"
 
  import cards from "../data/dataCards.json"
 
@@ -12,7 +13,11 @@ import "../styles/style.css"
 <BaseLayout>
     <Hero />
 
-
+    <div class = "buttons">
+        <Button text = "Všechny články" filter = "vse" active = {true}></Button>
+        <Button text = "Planety" filter = "planety"></Button>
+        <Button text = "Vesmír" filter = "vesmir"></Button>
+    </div>
     <section class = "cards container" >     
       {cards.map((card) => (
         <Card
@@ -22,10 +27,40 @@ import "../styles/style.css"
           href={card.href}
           theme={card.theme}
           type={card.type}
+          filter={card.filter}
         />
       ))}
        
     </section>
-	
+    
 </BaseLayout>
+<script>
+  const buttons = document.querySelectorAll<HTMLElement>(".btn");
+const cards = document.querySelectorAll<HTMLElement>(".card");
 
+  
+
+buttons.forEach(button => {
+  button.addEventListener("click", () => {
+
+    buttons.forEach(btn => {
+      btn.classList.remove("btn--active");
+    });
+
+    button.classList.add("btn--active");
+
+    const filter = button.dataset.filter;
+
+    cards.forEach(card => {
+      if (
+        filter === "vse" ||
+        card.dataset.type === filter
+      ) {
+        card.style.display = "";
+      } else {
+        card.style.display = "none";
+      }
+    });
+  });
+});
+</script>

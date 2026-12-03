@@ -1,7 +1,7 @@
 ---
 import  BaseLayout  from "../layouts/BaseLayout.astro";
 import cards from "../data/dataCards.json"
-import HeroOverlay from "../components/HeroOverlay.astro"
+import HeroArticle from "../components/HeroArticle.astro"
 import Article from "../components/Article.astro"
 
 export async function getStaticPaths() {
@@ -19,7 +19,7 @@ const { card } = Astro.props;
 ---
 
 <BaseLayout>
-  <HeroOverlay
+  <HeroArticle
     title={card.title}
     description={card.description}
     theme={card.theme}
